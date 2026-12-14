@@ -40,7 +40,7 @@
 	"discordnotifications-content": "Content:",
 	"discordnotifications-view-user-rights": "View or manage user rights",
 	"discordnotifications-change-user-groups": "%s has changed user groups for %s. New groups: %s",
-	"discordnotifications-change-user-groups-with-old": "↕️ $1 has changed user groups for $2. Old groups: $3. New groups: $4",
+	"discordnotifications-change-user-groups-with-old": "↕️ $1 has changed the user groups for $2. Old groups: $3. New groups: $4",
 	"discordnotifications-import-complete": "⤵️ The article $1 has been imported.",
 	"discordnotifications-moderation-pending": "🔍 $1 has submitted an edit for $2 to the [moderation queue]($3)."
 }
